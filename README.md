@@ -43,8 +43,7 @@ Data sekunder bersumber dari publikasi resmi **Badan Pusat Statistik (BPS)** men
 │   └── processed/            # Data bersih gabungan 514 kab/kota siap olah
 ├── scripts/
 │   ├── 01_Pemilihan_Sampel_Two_Staged.R    # Memilih Provinsi & Kabupaten/Kota
-│   ├── 02_sampling_tscs.R    # Penarikan sampel Two-Stage Cluster Sampling
-│   └── 03_estimation.R       # Perhitungan penduga, varians, SE, dan CI
+│   ├── Perbandingan_Regresi_Linear_vs_KNN_Kemiskinan.ipynb    # Perbandingan KNN Regression vs Regresi Berganda
 ├── output/
 │   └── sampel_terpilih.csv   # Daftar kabupaten/kota hasil sampling
 └── README.md
