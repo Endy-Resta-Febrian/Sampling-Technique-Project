@@ -15,9 +15,10 @@ Data sekunder bersumber dari publikasi resmi **Badan Pusat Statistik (BPS)** men
 
 | Kode | Variabel | Definisi Operasional | Satuan |
 | :--- | :--- | :--- | :--- |
-| $Y_1$ | **IPM** | Indeks Pembangunan Manusia menurut kabupaten/kota | Poin (0–100) |
-| $Y_2$ | **TPT** | Tingkat Pengangguran Terbuka (persentase angkatan kerja yang menganggur) | Persen (%) |
-| $Y_3$ | **PDRB** | Produk Domestik Regional Bruto Atas Dasar Harga Berlaku (ADHB) / Per Kapita | Miliar / Ribu Rupiah |
+| $Y$ | **PPM** | Presentase Penduduk Miskin (P0) | Persen (%) |
+| $X_1$ | **IPM** | Indeks Pembangunan Manusia menurut kabupaten/kota | Poin (0–100) |
+| $X_2$ | **TPT** | Tingkat Pengangguran Terbuka (persentase angkatan kerja yang menganggur) | Persen (%) |
+| $X_3$ | **PDRB** | Produk Domestik Regional Bruto Atas Dasar Harga Berlaku (ADHB) / Per Kapita | Miliar / Ribu Rupiah |
 
 ## ⚙️ Desain Sampling
 * **Populasi Sasaran:** Seluruh kabupaten/kota di Indonesia ($M = 514$ unit dalam $N = 38$ provinsi).
@@ -41,7 +42,7 @@ Data sekunder bersumber dari publikasi resmi **Badan Pusat Statistik (BPS)** men
 │   ├── raw/                  # Dataset mentah unduhan BPS (IPM, TPT, PDRB)
 │   └── processed/            # Data bersih gabungan 514 kab/kota siap olah
 ├── scripts/
-│   ├── 01_data_cleaning.R    # Pembersihan & penggabungan kode wilayah
+│   ├── 01_Pemilihan_Sampel_Two_Staged.R    # Memilih Provinsi & Kabupaten/Kota
 │   ├── 02_sampling_tscs.R    # Penarikan sampel Two-Stage Cluster Sampling
 │   └── 03_estimation.R       # Perhitungan penduga, varians, SE, dan CI
 ├── output/
